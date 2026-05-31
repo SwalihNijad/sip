@@ -1,0 +1,2134 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mangalore Hidden Gems - Premium Coastal Discovery</title>
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            ocean: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              300: '#7dd3fc',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              800: '#075985',
+              900: '#0c4a6e',
+            },
+            teal: {
+              400: '#2dd4bf',
+              500: '#14b8a6',
+              600: '#0d9488',
+              900: '#134e4a',
+            },
+            sunset: {
+              400: '#fb923c',
+              500: '#f97316',
+            },
+            sand: {
+              50: '#fcfaf8',
+              100: '#f5f0e6',
+              200: '#eaddc5',
+            }
+          },
+          fontFamily: {
+            sans: ['"Poppins"', 'sans-serif'],
+            heading: ['"Playfair Display"', 'serif']
+          },
+          animation: {
+            'wave-slow': 'wave 8s ease-in-out infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'typing': 'typing 1.5s infinite ease-in-out',
+            'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+          },
+          keyframes: {
+            wave: {
+              '0%, 100%': { transform: 'translateY(0) scaleY(1)' },
+              '50%': { transform: 'translateY(-10px) scaleY(1.05)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-15px)' },
+            },
+            typing: {
+              '0%, 100%': { transform: 'translateY(0)', opacity: 0.5 },
+              '50%': { transform: 'translateY(-4px)', opacity: 1 },
+            },
+            fadeInUp: {
+              '0%': { opacity: 0, transform: 'translateY(20px)' },
+              '100%': { opacity: 1, transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    } 
+  </script>
+
+  <style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      background-color: #fcfaf8;
+    }
+
+    .glass-nav {
+      background: rgba(252, 250, 248, 0.75);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(14, 165, 233, 0.1);
+    }
+
+    .dark .glass-nav {
+      background: rgba(8, 47, 73, 0.75);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      box-shadow: 0 10px 30px -10px rgba(14, 165, 233, 0.08);
+    }
+
+    .dark .glass-card {
+      background: rgba(12, 74, 110, 0.35);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4);
+    }
+
+    .glass-modal {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    }
+
+    .dark .glass-modal {
+      background: rgba(8, 47, 73, 0.96);
+      backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+    }
+
+    .text-coastal {
+      background: linear-gradient(135deg, #0ea5e9, #14b8a6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .bg-coastal {
+      background: linear-gradient(135deg, #0ea5e9, #14b8a6);
+    }
+
+    /* Clean scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgba(14, 165, 233, 0.25);
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(14, 165, 233, 0.45);
+    }
+
+    .masonry-grid {
+      column-count: 1;
+      column-gap: 1.5rem;
+    }
+
+    @media (min-width: 640px) {
+      .masonry-grid {
+        column-count: 2;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .masonry-grid {
+        column-count: 3;
+      }
+    }
+
+    .masonry-item {
+      break-inside: avoid;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Hide scrollbar for horizontal scrolling elements */
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+
+  <!-- React & ReactDOM -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- Babel -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <!-- Framer Motion -->
+  <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+</head>
+
+<body
+  class="text-slate-800 dark:bg-[#082f49] dark:text-slate-100 transition-colors duration-500 min-h-screen flex flex-col selection:bg-ocean-200 selection:text-ocean-900">
+  <div id="root" class="flex flex-col min-h-screen relative overflow-hidden"></div>
+
+  <script type="text/babel">
+    const { useState, useEffect, useRef } = React;
+    const { motion, AnimatePresence } = window.Motion;
+
+    // --- Icons --- 
+    const IconMenu = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>;
+    const IconX = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>;
+    const IconMapPin = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>;
+    const IconStar = ({ filled = true }) => <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill={filled ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-sunset-500"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>;
+    const IconCompass = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" /></svg>;
+    const IconMessage = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z" /></svg>;
+    const IconSun = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg>;
+    const IconMoon = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>;
+    const IconSend = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>;
+    const IconHeart = ({ filled }) => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill={filled ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={filled ? "text-sunset-500" : ""}><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>;
+    const IconArrowRight = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>;
+    const IconCoffee = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1" /><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" /><line x1="6" x2="6" y1="2" y2="4" /><line x1="10" x2="10" y1="2" y2="4" /><line x1="14" x2="14" y1="2" y2="4" /></svg>;
+    const IconClock = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>;
+    const IconPhone = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>;
+    const IconCloudSun = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="M20 12h2" /><path d="m19.07 4.93-1.41 1.41" /><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128" /><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z" /></svg>;
+    const IconTicket = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /><path d="M13 5v2" /><path d="M13 17v2" /><path d="M13 11v2" /></svg>;
+    const IconUsers = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>;
+    const IconImage = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></svg>;
+    const IconUpload = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="17 8 12 3 7 8" /><line x1="12" y1="3" x2="12" y2="15" /></svg>;
+    const IconArrowLeft = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" /></svg>;
+    const IconSparkles = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275Z" /><path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5.5Z" /><path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1Z" /></svg>;
+    const IconMail = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>;
+    const IconGlobe = () => <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg>;
+
+    // --- Mock Data --- 
+    const initialPlaces = [
+      {
+        id: 1,
+        name: "Adyar Falls",
+        category: "Waterfall",
+        rating: 4.8,
+        image: "assets/adyar_falls.png",
+        desc: "A beautiful seasonal waterfall cascading down dark brown laterite steps in a lush green valley.",
+        fullDesc: "Adyar Falls, also known as Valachil Falls, is a spectacular seasonal waterfall nestled on the quiet outskirts of Mangalore. Surrounded by dense tropical forest, palm groves, and rich foliage, the falls cascade over stepped laterite rocks into a cool, natural pool. It is an excellent destination for short hikes and nature photography, offering extreme peacefulness especially during and after the monsoon season.",
+        time: "8:00 AM - 5:30 PM",
+        bestTime: "June to October (Monsoon)",
+        nearby: "Valachil Hill, Netravathi River",
+        tips: "Wear study boots with good grip. The rock steps can get very slippery during rainfall.",
+        weather: "27°C, Humid",
+        entryFee: "Free",
+        crowd: "Low to Medium",
+        contact: "N/A",
+        distance: "12 km from Mangalore City",
+        duration: "25 mins travel time",
+        reviews: [
+          { user: "Prathik K.", text: "A wonderful pocket of nature hidden near the city. Very refreshing!", rating: 5 }
+        ],
+        gallery: [
+          "assets/adyar_falls.png"
+        ],
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Adyar+Falls+Mangalore"
+      },
+      {
+        id: 2,
+        name: "Battapady Beach",
+        category: "Hidden Beach",
+        rating: 4.9,
+        image: "assets/battapady_beach.png",
+        desc: "A pristine coastal escape in Ullal featuring dramatic stone sea walls and peaceful sunsets.",
+        fullDesc: "Battapady Beach is one of the most scenic, untouched beaches in the Ullal region of Mangalore. Far from commercial crowds, it is famous for its shoreline bordered by stone sea walls and rocky erosion control blocks that create a highly cinematic coastal aesthetic. Ideal for soul-searching walks, quiet sunbathing, and spectacular, unobstructed evening sunset views.",
+        time: "6:00 AM - 7:00 PM",
+        bestTime: "October to February",
+        nearby: "Someshwara Temple, Ullal Estuary",
+        tips: "Carry your own water and light snacks, as there are no shacks or shops near this stretch.",
+        weather: "28°C, Breezy",
+        entryFee: "Free",
+        crowd: "Low",
+        contact: "N/A",
+        distance: "15 km from Mangalore City",
+        duration: "35 mins travel time",
+        reviews: [
+          { user: "Ananya R.", text: "The sea wall rocks look amazing at sunset. So peaceful and clean.", rating: 5 }
+        ],
+        gallery: [
+          "assets/battapady_beach.png"
+        ],
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Battapady+Beach+Mangalore"
+      },
+      {
+        id: 3,
+        name: "Saripalla Viewpoint",
+        category: "Scenic Viewpoint",
+        rating: 4.7,
+        image: "assets/saripalla_viewpoint.png",
+        desc: "A stunning hilltop offering a panoramic look over the winding Netravathi River and valley.",
+        fullDesc: "Saripalla Viewpoint is an elevated hilltop sanctuary on the eastern fringes of Mangalore. It offers an incredible panoramic overview of the Netravathi River curving majestically through endless stretches of green coconut plantations and rural valleys. Highly favored by locals as a sunrise and sunset lookout spot to catch a cool breeze and enjoy coastal topography.",
+        time: "5:30 AM - 6:30 PM",
+        bestTime: "September to March",
+        nearby: "Adyar Hill, Netravathi River Bridge",
+        tips: "Perfect for early morning meditation or evening landscape photography. Drive slowly up the hillside road.",
+        weather: "26°C, Windy",
+        entryFee: "Free",
+        crowd: "Low",
+        contact: "N/A",
+        distance: "10 km from Mangalore City",
+        duration: "20 mins travel time",
+        reviews: [
+          { user: "Rohan D.", text: "Truly a secret balcony to view Mangalore's beautiful green valley.", rating: 5 }
+        ],
+        gallery: [
+          "assets/saripalla_viewpoint.png"
+        ],
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Saripalla+Viewpoint+Mangalore"
+      },
+      {
+        id: 4,
+        name: "Sasihithlu Estuary",
+        category: "Scenic Estuary",
+        rating: 4.9,
+        image: "assets/sasihithlu_beach.png",
+        desc: "A breathtaking white sand spit where the Shambhavi and Nandini rivers merge with the sea.",
+        fullDesc: "Sasihithlu Estuary is a geographic masterpiece where the Shambhavi and Nandini rivers converge before entering the Arabian Sea. Featuring an expansive spit of pure white sand, this pristine beach is world-famous as the home of surfing in India. The double-sided waterfront view offers one of the most stunning, tranquil coastal experiences in the state.",
+        time: "6:00 AM - 6:30 PM",
+        bestTime: "November to April",
+        nearby: "Mantra Surf Ashram, NITK Beach",
+        tips: "Ideal for trying out surf lessons. Be cautious of high tides and deep waters near the river mouth.",
+        weather: "30°C, Breezy",
+        entryFee: "Free",
+        crowd: "Medium",
+        contact: "+91 98765 43210 (Local Surf Club)",
+        distance: "25 km from Mangalore City",
+        duration: "45 mins travel time",
+        reviews: [
+          { user: "Karan S.", text: "Unmatched aesthetic of river meeting ocean. Surfing here is a dream.", rating: 5 }
+        ],
+        gallery: [
+          "assets/sasihithlu_beach.png"
+        ],
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Sasihithlu+Estuary+Mangalore"
+      },
+      {
+        id: 5,
+        name: "Arbi Falls",
+        category: "Waterfall",
+        rating: 4.6,
+        image: "assets/arbi_falls.png",
+        desc: "A hidden forest waterfall near Kulshekar cascading over stepped rocks into a natural basin.",
+        fullDesc: "Arbi Falls is a hidden, shaded oasis in the Kulshekar neighborhood of Mangalore. This seasonal, stepping waterfall flows down rocky ledges amidst dense tropical ferns and wild trees. Tucked away from typical city roads, it provides a quiet sanctuary of natural sounds and crisp breezes perfect for unwinding.",
+        time: "7:30 AM - 5:00 PM",
+        bestTime: "July to November",
+        nearby: "Kulshekar Kudupu Road",
+        tips: "Best enjoyed during the peak of monsoon. Take a short trek inside the green trail to reach the pool.",
+        weather: "26°C, Cool",
+        entryFee: "Free",
+        crowd: "Low",
+        contact: "N/A",
+        distance: "7 km from Mangalore City",
+        duration: "15 mins travel time",
+        reviews: [
+          { user: "Shwetha M.", text: "Small, beautiful seasonal falls inside a green pocket. Peaceful.", rating: 4.5 }
+        ],
+        gallery: [
+          "assets/arbi_falls.png"
+        ],
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Arbi+Falls+Mangalore"
+      },
+      {
+        id: 6,
+        name: "Pilikula Nisargadhama",
+        category: "Eco Tourism",
+        rating: 4.8,
+        image: "assets/pilikula_nisargadhama.png",
+        desc: "A peaceful eco-destination showcasing coastal Karnataka's heritage Guthu Mane and nature trails.",
+        fullDesc: "Pilikula Nisargadhama is a sprawling eco-tourism park near Vamanjoor. It includes a beautiful biological reserve, botanical gardens, boating lakes, and most notably, the authentic reconstructed Guthu Mane. This heritage Bunt manor house exhibits gorgeous solid wood carvings, high pillars, and classic clay tiling, giving a deep dive into historical coastal Dakshina Kannada lifestyle.",
+        time: "9:30 AM - 5:30 PM",
+        bestTime: "September to March",
+        nearby: "Golf Club, Heritage Village",
+        tips: "Do not miss the Guthu Mane heritage tour and the traditional artisan weavers workshop inside the village.",
+        weather: "29°C, Sunny",
+        entryFee: "₹50 (Heritage Village Entry)",
+        crowd: "Medium to High",
+        contact: "+91 824 226 3601",
+        distance: "12 km from Mangalore City",
+        duration: "25 mins travel time",
+        reviews: [
+          { user: "Anita D.", text: "Beautiful traditional Guthu house and very well maintained park.", rating: 4.5 }
+        ],
+        gallery: [
+          "assets/pilikula_nisargadhama.png"
+        ],
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Pilikula+Nisargadhama+Mangalore"
+      }
+    ];
+
+    const initialFoods = [
+      {
+        id: 1,
+        name: "Kori Rotti",
+        image: "assets/kori_rotti.png",
+        desc: "A beloved traditional Tuluva classic. Wafer-thin, crispy, lacy rice sheets (Rotti) served alongside a richly spiced, deeply red chicken curry cooked with fresh coconut milk and local spices."
+      },
+      {
+        id: 2,
+        name: "Neer Dosa with Fish Fry",
+        image: "assets/neer_dosa_fish_fry.png",
+        desc: "The ultimate coastal combination. Delicate, feather-light, lacy rice crepes made from fine raw rice batter (Neer Dosa) paired with a crispy, pan-fried slice of fresh King Fish (Anjal) coated in authentic red chili spices."
+      },
+      {
+        id: 3,
+        name: "Mangalorean Buns",
+        image: "assets/mangbuns.png",
+        desc: "A highly popular coastal tea-time snack. Sweet, fluffy, golden-brown banana-infused deep-fried bread, rolled thick with a hint of cumin and served piping hot with fresh grated coconut chutney."
+      },
+      {
+        id: 4,
+        name: "Chicken Ghee Roast",
+        image: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+        desc: "The legendary, fiery-red signature dish of Mangalore. Succulent chicken pieces are slow-roasted in generous amounts of pure ghee, combined with a secret paste of local coastal spices, red chilies, and tamarind."
+      },
+      {
+        id: 5,
+        name: "Kane Rava Fry",
+        image: "assets/fish.png",
+        desc: "A local coastal seafood delicacy. Fresh Lady Fish (Kane) marinated in a hot red chili paste, coated in crisp semolina (rava), and shallow-fried to perfection, making it crunchy on the outside and tender inside."
+      },
+      {
+        id: 6,
+        name: "Prawn Ghee Roast",
+        image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+        desc: "An incredible variation of the classic ghee roast. Fresh, juicy prawns slow-cooked in pure ghee with a rich, dry, fiery chili masala paste, curry leaves, and a dash of tamarind for a perfect tangy kick."
+      },
+      {
+        id: 7,
+        name: "Pathrode",
+        image: "assets/pathr.png",
+        desc: "A unique and healthy traditional dish. Colocasia (taro) leaves smeared with a spicy, tangy rice and coconut paste, rolled tightly, steamed, and then sliced and pan-fried with mustard seeds."
+      },
+      {
+        id: 8,
+        name: "Golibaje",
+        image: "assets/goli.png",
+        desc: "Also known as Mangalore Bajji. Soft, light, incredibly spongy deep-fried golden fritters made of maida and curd, spiced with finely chopped ginger, curry leaves, and fresh coconut chunks."
+      },
+      {
+        id: 9,
+        name: "Mangalorean Fish Curry Meal",
+        image: "assets/mangalore_food.png",
+        desc: "The ultimate daily coastal diet. A steaming hot platter of local red-boiled parboiled rice served with a tangy, spicy coconut-based fish curry, fried fish, and local vegetable stir-fries."
+      },
+      {
+        id: 10,
+        name: "Gadbad Ice Cream",
+        image: "assets/gudbud.png",
+        desc: "Mangalore's world-famous layered ice cream sundae. Served in a tall glass featuring layers of strawberry, vanilla, and mango ice creams, interspersed with fresh fruits, dry fruits, nuts, and sweet jelly."
+      },
+      {
+        id: 11,
+        name: "Semige",
+        image: "assets/seme.png",
+        desc: "Traditional handmade rice noodles (string hoppers). Freshly pressed and steamed, served traditionally with sweet cardamom-infused coconut milk (called coconut milk ras) or paired with spicy chicken gravy."
+      },
+      {
+        id: 12,
+        name: "Kotte Kadubu",
+        image: "assets/kot.png",
+        desc: "A highly aromatic breakfast delicacy. Traditional savory rice-and-lentil idli batter poured into beautifully hand-woven cups made from fresh jackfruit leaves (kottes), then steamed to soft, fragrant perfection."
+      }
+    ];
+
+    const initialArtisans = [
+      {
+        id: 1,
+        name: "Kadri Rocks",
+        category: "Handicrafts & Art Space",
+        image: "assets/kadri_rocks.png",
+        desc: "A beautifully restored, century-old traditional Mangalorean heritage house acting as an art gallery and creative space. It exhibits clay pottery, earthen cookware, stone carvings, jute bags, and hosts hands-on pottery workshops in a lush garden setting.",
+        address: "Kadri Kambla Road, opposite Vijaya Clinic, Kadri, Mangalore, Karnataka 575003",
+        contact: "+91 824 245 6789 / info@kadrirocksgallery.com",
+        hours: "10:00 AM - 6:00 PM (Daily)",
+        distance: "4 km from Mangalore City",
+        duration: "10 mins travel time",
+        bestTime: "Year-round (Weekend workshops preferred)",
+        entryFee: "Free (Workshop fees apply)",
+        tips: "Try their hands-on pottery workshops; booking in advance is highly recommended.",
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Kadri+Rocks+Art+Gallery+Mangalore"
+      },
+      {
+        id: 2,
+        name: "Cauvery Karnataka State Arts & Crafts Emporium",
+        category: "Government Emporium",
+        image: "assets/cauvery_emporium.png",
+        desc: "The official state emporium showcasing authentic sandalwood carvings, rosewood inlay work, Bidriware, and traditional metalcrafts.",
+        address: "Hampankatta Cross Road, Hampankatta, Mangalore, Karnataka 575001",
+        contact: "+91 824 242 1243 / support@cauverycrafts.com",
+        hours: "10:30 AM - 8:00 PM (Mon - Sat)",
+        distance: "1.5 km from Mangalore City",
+        duration: "5 mins travel time",
+        bestTime: "Year-round",
+        entryFee: "Free",
+        tips: "Excellent spot to buy genuine sandalwood carvings and Mysore silk with state certification.",
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Cauvery+Karnataka+State+Arts+and+Crafts+Emporium+Mangalore"
+      },
+      {
+        id: 3,
+        name: "The Cottage Crafts",
+        category: "Souvenirs & Handicrafts",
+        image: "assets/cottage_crafts.png",
+        desc: "A charming boutique store offering hand-loomed apparel, ethnic home decor, brass lamps, and traditional coastal terracotta crafts.",
+        address: "Falnir Road, Hampankatta, Mangalore, Karnataka 575002",
+        contact: "+91 824 425 6789",
+        hours: "9:30 AM - 7:30 PM (Daily)",
+        distance: "2 km from Mangalore City",
+        duration: "7 mins travel time",
+        bestTime: "Year-round",
+        entryFee: "Free",
+        tips: "Great collection of terracotta windchimes and traditional brass lamps for souvenirs.",
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=The+Cottage+Crafts+Falnir+Mangalore"
+      },
+      {
+        id: 4,
+        name: "Karavali Crafts",
+        category: "Traditional Handicrafts",
+        image: "assets/karavali_crafts.png",
+        desc: "Dedicated to the preservation of coastal heritage through products carved from polished coconut shells, bamboo, and colorful Channapatna wooden toys.",
+        address: "Ladyhill Road, Ladyhill, Mangalore, Karnataka 575006",
+        contact: "+91 99001 12233 / contact@karavalicrafts.in",
+        hours: "10:00 AM - 7:00 PM (Mon - Sat)",
+        distance: "4.5 km from Mangalore City",
+        duration: "12 mins travel time",
+        bestTime: "Year-round",
+        entryFee: "Free",
+        tips: "Look for coconut shell items; they make extremely light and unique travel gifts.",
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Karavali+Crafts+Ladyhill+Mangalore"
+      },
+      {
+        id: 5,
+        name: "Yakshagana & Costume Artisans",
+        category: "Traditional Arts & Costumes",
+        image: "assets/yakshagana_costumes.png",
+        desc: "A highly specialized heritage workshop handcrafting the grand wooden headgears (Kirita), chest shields, ornaments, and vivid costumes for coastal Karnataka's ancient Yakshagana theater.",
+        address: "Car Street, Alake, Mangalore, Karnataka 575001",
+        contact: "+91 94481 55667 / yakshaart@gmail.com",
+        hours: "9:00 AM - 6:00 PM (Daily)",
+        distance: "3 km from Mangalore City",
+        duration: "8 mins travel time",
+        bestTime: "Year-round (Prior request recommended to see artisans working)",
+        entryFee: "Free",
+        tips: "Respect the workspace as headgears (Kirita) are considered sacred folk art objects.",
+        mapsLink: "https://www.google.com/maps/search/?api=1&query=Yakshagana+and+Costume+Artisans+Mangalore"
+      }
+    ];
+
+    const initialGalleryImages = [
+      "assets/battapady_beach.png",
+      "assets/sasihithlu_beach.png",
+      "assets/adyar_falls.png",
+      "assets/saripalla_viewpoint.png",
+      "assets/arbi_falls.png",
+      "assets/pilikula_nisargadhama.png",
+      "assets/kori_rotti.png",
+      "assets/neer_dosa_fish_fry.png",
+      "assets/mangalore_food.png",
+      "assets/mangalore_food.png",
+      "assets/kadri_rocks.png",
+      "assets/cauvery_emporium.png",
+      "assets/cottage_crafts.png",
+      "assets/karavali_crafts.png",
+      "assets/yakshagana_costumes.png"
+    ];
+
+    // --- Components --- 
+
+    const Navbar = ({ currentPage, setCurrentPage, theme, toggleTheme }) => {
+      const [isOpen, setIsOpen] = useState(false);
+      const [scrolled, setScrolled] = useState(false);
+
+      useEffect(() => {
+        const handleScroll = () => setScrolled(window.scrollY > 20);
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+      }, []);
+
+      const navLinks = [
+        { name: 'Dashboard', id: 'home', icon: IconCompass },
+        { name: 'Hidden Gems', id: 'explore', icon: IconMapPin },
+        { name: 'Culinary', id: 'culture', icon: IconCoffee },
+        { name: 'Artisans', id: 'artisans', icon: IconSparkles },
+        { name: 'Gallery', id: 'gallery', icon: IconImage },
+        { name: 'AI Guide', id: 'ai', icon: IconMessage },
+      ];
+
+      return (
+        <nav className={`fixed w-full z-40 transition-all duration-500 ${scrolled ? 'glass-nav py-3' : 'bg-transparent py-5'}`}>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex justify-between items-center">
+              <div className="flex-shrink-0 flex items-center cursor-pointer gap-3 group" onClick={() => setCurrentPage('home')}>
+                <div className="w-10 h-10 rounded-xl bg-coastal flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+                  <span className="font-heading font-bold text-2xl">M</span>
+                </div>
+                <span className="font-heading font-bold text-2xl tracking-tight text-slate-900 dark:text-white">Mangalore.</span>
+              </div>
+
+              {/* Desktop Menu */}
+              <div className="hidden md:flex items-center space-x-1">
+                <div className="flex glass-card p-1.5 rounded-full mr-6">
+                  {navLinks.map((link) => (
+                    <button
+                      key={link.id}
+                      onClick={() => setCurrentPage(link.id)}
+                      className={`px-5 py-2 text-sm font-semibold rounded-full transition-all duration-300 ${currentPage === link.id
+                        ? 'bg-slate-900 text-white shadow-md dark:bg-teal-500 dark:text-slate-900'
+                        : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+                        }`}
+                    >
+                      {link.name}
+                    </button>
+                  ))}
+                </div>
+
+                <button onClick={toggleTheme} className="p-3 rounded-full glass-card text-slate-700 dark:text-slate-200 hover:scale-105 transition-transform">
+                  {theme === 'dark' ? <IconSun /> : <IconMoon />}
+                </button>
+              </div>
+
+              {/* Mobile menu button */}
+              <div className="md:hidden flex items-center space-x-4">
+                <button onClick={toggleTheme} className="p-2 rounded-full text-slate-700 dark:text-slate-200">
+                  {theme === 'dark' ? <IconSun /> : <IconMoon />}
+                </button>
+                <button onClick={() => setIsOpen(!isOpen)} className="text-slate-900 dark:text-white focus:outline-none">
+                  {isOpen ? <IconX /> : <IconMenu />}
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {/* Mobile Menu */}
+          <AnimatePresence>
+            {isOpen && (
+              <motion.div
+                initial={{ opacity: 0, y: -20 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -20 }}
+                className="absolute top-full left-0 w-full glass-nav border-t border-ocean-100 dark:border-ocean-800 shadow-xl"
+              >
+                <div className="px-4 py-6 space-y-2">
+                  {navLinks.map((link) => (
+                    <button
+                      key={link.id}
+                      onClick={() => { setCurrentPage(link.id); setIsOpen(false); }}
+                      className={`block w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-colors ${currentPage === link.id
+                        ? 'bg-ocean-50 text-ocean-600 dark:bg-ocean-800 dark:text-teal-400'
+                        : 'text-slate-600 dark:text-slate-300'
+                        }`}
+                    >
+                      <div className="flex items-center space-x-3">
+                        <link.icon />
+                        <span>{link.name}</span>
+                      </div>
+                    </button>
+                  ))}
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </nav>
+      );
+    };
+
+    const Hero = ({ setCurrentPage }) => (
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden"
+      >
+        {/* Coastal Background Elements */}
+        <div className="absolute inset-0">
+          <img src="assets/battapady_beach.png" alt="Hero" className="w-full h-full object-cover opacity-80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/30 via-white/10 to-[#fcfaf8] dark:from-[#082f49]/60 dark:via-[#082f49]/80 dark:to-[#082f49]"></div>
+        </div>
+
+        <div className="relative z-10 text-center px-4 max-w-5xl mx-auto mt-10">
+          <motion.div
+            initial={{ y: 30, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+          >
+            <span className="inline-block mb-6 px-5 py-2 rounded-full glass-card text-teal-700 dark:text-teal-300 font-medium text-sm tracking-widest uppercase shadow-sm">
+              Premium Coastal Discovery
+            </span>
+            <h1 className="text-5xl md:text-8xl font-heading font-bold mb-6 text-slate-900 dark:text-white leading-[1.1] drop-shadow-sm">
+              Unveil the Hidden <br className="hidden md:block" />
+              <span className="text-coastal italic pr-2">Gems of Mangalore</span>
+            </h1>
+            <p className="text-lg md:text-xl text-slate-700 dark:text-slate-300 mb-12 max-w-2xl mx-auto font-light leading-relaxed">
+              Step away from the ordinary. Explore secret beaches, historic laterite formations, and legendary culinary creations in Karnataka's vibrant coastal hub.
+            </p>
+            <div className="flex flex-col sm:flex-row justify-center items-center gap-6">
+              <button
+                onClick={() => setCurrentPage('explore')}
+                className="px-10 py-4 bg-slate-900 dark:bg-teal-500 text-white dark:text-slate-900 font-semibold rounded-full hover:scale-105 transition-all w-full sm:w-auto shadow-xl shadow-slate-900/20 dark:shadow-teal-500/20 flex items-center justify-center gap-2"
+              >
+                Begin the Journey <IconArrowRight />
+              </button>
+            </div>
+          </motion.div>
+        </div>
+
+        {/* Scroll Indicator */}
+        <motion.div
+          animate={{ y: [0, 10, 0] }}
+          transition={{ repeat: Infinity, duration: 2 }}
+          className="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-slate-500 dark:text-slate-400"
+        >
+          <div className="w-6 h-10 border-2 border-current rounded-full flex justify-center pt-2">
+            <div className="w-1.5 h-1.5 bg-current rounded-full"></div>
+          </div>
+        </motion.div>
+      </motion.div>
+    );
+
+    const PlaceCard = ({ place, onClick, onToggleWishlist, isWishlisted }) => {
+      return (
+        <motion.div
+          whileHover={{ y: -8 }}
+          className="glass-card rounded-[2rem] overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:shadow-ocean-500/10 flex flex-col h-full relative cursor-pointer"
+          onClick={onClick}
+        >
+          <div className="relative h-64 overflow-hidden m-2 rounded-[1.5rem]">
+            <img
+              src={place.image}
+              alt={place.name}
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+
+            <button
+              onClick={(e) => { e.stopPropagation(); onToggleWishlist(place.id); }}
+              className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm p-2.5 rounded-full text-slate-400 hover:text-sunset-500 transition-colors shadow-sm z-10"
+            >
+              <IconHeart filled={isWishlisted} />
+            </button>
+            <div className="absolute top-4 left-4 bg-black/40 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-sm">
+              {place.category}
+            </div>
+          </div>
+
+          <div className="p-6 flex flex-col flex-grow">
+            <div className="flex justify-between items-center mb-2">
+              <h3 className="text-xl font-heading font-semibold text-slate-900 dark:text-white group-hover:text-ocean-500 dark:group-hover:text-teal-400 transition-colors">
+                {place.name}
+              </h3>
+              <div className="flex items-center gap-1 bg-amber-50 dark:bg-slate-800 px-2 py-1 rounded-md text-sunset-500 font-semibold text-xs border border-sunset-100 dark:border-slate-700">
+                <IconStar /> <span>{place.rating}</span>
+              </div>
+            </div>
+            <p className="text-sm text-slate-600 dark:text-slate-300 font-light flex-grow leading-relaxed mb-4">
+              {place.desc}
+            </p>
+
+            {/* Premium Tourist Experience Metrics */}
+            <div className="grid grid-cols-2 gap-2 text-xs border-t border-slate-100 dark:border-slate-800/60 pt-4 mb-4">
+              <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+                <span className="text-ocean-500 dark:text-teal-400"><IconMapPin /></span>
+                <span className="truncate" title={place.distance}>{place.distance.split(" from")[0]}</span>
+              </div>
+              <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+                <span className="text-ocean-500 dark:text-teal-400"><IconClock /></span>
+                <span className="truncate" title={place.duration}>{place.duration.split(" travel")[0]}</span>
+              </div>
+              <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300 col-span-2">
+                <span className="text-ocean-500 dark:text-teal-400"><IconCloudSun /></span>
+                <span className="truncate" title={place.bestTime}>{place.bestTime}</span>
+              </div>
+              <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300 col-span-2">
+                <span className="text-ocean-500 dark:text-teal-400"><IconTicket /></span>
+                <span className="truncate" title={place.entryFee}>{place.entryFee}</span>
+              </div>
+            </div>
+
+            {/* Quick Travel Tip */}
+            <div className="mb-4 text-[11px] bg-slate-50 dark:bg-slate-800/40 p-2.5 rounded-xl border border-slate-100 dark:border-slate-800 flex items-start gap-2">
+              <span className="text-amber-500 text-xs mt-0.5">💡</span>
+              <p className="text-slate-600 dark:text-slate-300 italic font-light line-clamp-2 leading-relaxed">
+                {place.tips}
+              </p>
+            </div>
+
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+              <span className="flex items-center gap-1"><IconClock /> {place.time}</span>
+              <span className="font-semibold text-ocean-600 dark:text-teal-400 group-hover:translate-x-1 transition-transform flex items-center gap-1">
+                Explore <IconArrowRight />
+              </span>
+            </div>
+          </div>
+        </motion.div>
+      );
+    };
+
+    const Modal = ({ isOpen, onClose, place, onToggleWishlist, isWishlisted, onAddReview }) => {
+      if (!isOpen || !place) return null;
+
+      const [newReviewUser, setNewReviewUser] = useState("");
+      const [newReviewText, setNewReviewText] = useState("");
+      const [newReviewRating, setNewReviewRating] = useState(5);
+      const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+      const handleReviewSubmit = (e) => {
+        e.preventDefault();
+        if (!newReviewUser || !newReviewText) return;
+        onAddReview(place.id, {
+          user: newReviewUser,
+          text: newReviewText,
+          rating: Number(newReviewRating)
+        });
+        setNewReviewUser("");
+        setNewReviewText("");
+        setNewReviewRating(5);
+      };
+
+      return (
+        <AnimatePresence>
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-slate-900/70 backdrop-blur-md"
+            onClick={onClose}
+          >
+            <motion.div
+              initial={{ scale: 0.95, opacity: 0, y: 20 }}
+              animate={{ scale: 1, opacity: 1, y: 0 }}
+              exit={{ scale: 0.95, opacity: 0, y: 20 }}
+              onClick={e => e.stopPropagation()}
+              className="glass-modal w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-[2rem] shadow-2xl hide-scrollbar relative flex flex-col"
+            >
+              <button
+                onClick={onClose}
+                className="absolute top-4 right-4 z-10 w-10 h-10 bg-black/20 hover:bg-black/40 backdrop-blur-md rounded-full flex items-center justify-center text-white transition-colors"
+              >
+                <IconX />
+              </button>
+
+              <div className="relative h-64 sm:h-96 w-full flex-shrink-0">
+                <img src={place.gallery && place.gallery.length > 0 ? place.gallery[currentImageIndex] : place.image} alt={place.name} className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent"></div>
+                <div className="absolute bottom-6 left-6 right-6">
+                  <div className="flex flex-col sm:flex-row justify-between sm:items-end gap-4">
+                    <div>
+                      <span className="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-xs font-semibold rounded-full mb-3 inline-block uppercase tracking-wider">
+                        {place.category}
+                      </span>
+                      <h2 className="text-3xl sm:text-5xl font-heading font-bold text-white">{place.name}</h2>
+                    </div>
+                    <button
+                      onClick={() => onToggleWishlist(place.id)}
+                      className="flex items-center justify-center gap-2 bg-white text-slate-900 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform shadow-lg self-start sm:self-auto"
+                    >
+                      <IconHeart filled={isWishlisted} /> {isWishlisted ? "Wishlisted" : "Add to Wishlist"}
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div className="p-6 sm:p-8">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                  <div className="lg:col-span-2 space-y-8">
+                    <div>
+                      <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white mb-3">About the Destination</h3>
+                      <p className="text-slate-600 dark:text-slate-300 leading-relaxed font-light">{place.fullDesc}</p>
+                    </div>
+
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                      <div className="glass-card p-4 rounded-2xl flex gap-3 items-start">
+                        <div className="text-teal-500 mt-0.5"><IconClock /></div>
+                        <div>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold mb-1">Timing</p>
+                          <p className="text-slate-800 dark:text-slate-200 font-medium text-sm">{place.time}</p>
+                        </div>
+                      </div>
+                      <div className="glass-card p-4 rounded-2xl flex gap-3 items-start">
+                        <div className="text-sunset-500 mt-0.5"><IconCloudSun /></div>
+                        <div>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold mb-1">Weather</p>
+                          <p className="text-slate-800 dark:text-slate-200 font-medium text-sm">{place.weather}</p>
+                        </div>
+                      </div>
+                      <div className="glass-card p-4 rounded-2xl flex gap-3 items-start">
+                        <div className="text-ocean-500 mt-0.5"><IconTicket /></div>
+                        <div>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold mb-1">Entry</p>
+                          <p className="text-slate-800 dark:text-slate-200 font-medium text-sm">{place.entryFee}</p>
+                        </div>
+                      </div>
+                      <div className="glass-card p-4 rounded-2xl flex gap-3 items-start">
+                        <div className="text-purple-500 mt-0.5"><IconUsers /></div>
+                        <div>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold mb-1">Crowd Factor</p>
+                          <p className="text-slate-800 dark:text-slate-200 font-medium text-sm">{place.crowd}</p>
+                        </div>
+                      </div>
+                      <div className="glass-card p-4 rounded-2xl flex gap-3 items-start">
+                        <div className="text-rose-500 mt-0.5"><IconMapPin /></div>
+                        <div>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold mb-1">Distance</p>
+                          <p className="text-slate-800 dark:text-slate-200 font-medium text-sm">{place.distance}</p>
+                        </div>
+                      </div>
+                      <div className="glass-card p-4 rounded-2xl flex gap-3 items-start">
+                        <div className="text-indigo-500 mt-0.5"><IconClock /></div>
+                        <div>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold mb-1">Travel Time</p>
+                          <p className="text-slate-800 dark:text-slate-200 font-medium text-sm">{place.duration}</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white mb-4">Traveler Reviews</h3>
+                      <div className="space-y-4">
+                        {place.reviews.map((rev, idx) => (
+                          <div key={idx} className="bg-slate-50 dark:bg-slate-800/40 p-4 rounded-2xl border border-slate-100 dark:border-slate-800">
+                            <div className="flex items-center justify-between mb-2">
+                              <span className="font-semibold text-slate-800 dark:text-slate-200">{rev.user}</span>
+                              <div className="flex items-center gap-1 bg-white dark:bg-slate-700 px-2.5 py-1 rounded-md shadow-sm">
+                                <IconStar /> <span className="text-xs font-bold text-slate-800 dark:text-slate-200">{rev.rating}</span>
+                              </div>
+                            </div>
+                            <p className="text-sm text-slate-600 dark:text-slate-300 italic font-light">"{rev.text}"</p>
+                          </div>
+                        ))}
+                      </div>
+
+                      {/* Add Review Form */}
+                      <form onSubmit={handleReviewSubmit} className="mt-6 p-5 glass-card rounded-2xl space-y-4">
+                        <h4 className="text-sm font-semibold text-slate-800 dark:text-slate-200 uppercase tracking-wider">Leave a Review</h4>
+                        <div className="grid grid-cols-2 gap-4">
+                          <input
+                            type="text"
+                            placeholder="Your name"
+                            value={newReviewUser}
+                            onChange={(e) => setNewReviewUser(e.target.value)}
+                            className="p-3 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 outline-none text-slate-800 dark:text-slate-100"
+                            required
+                          />
+                          <select
+                            value={newReviewRating}
+                            onChange={(e) => setNewReviewRating(e.target.value)}
+                            className="p-3 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 outline-none text-slate-800 dark:text-slate-100"
+                          >
+                            <option value={5}>⭐⭐⭐⭐⭐ (5/5)</option>
+                            <option value={4}>⭐⭐⭐⭐ (4/5)</option>
+                            <option value={3}>⭐⭐⭐ (3/5)</option>
+                            <option value={2}>⭐⭐ (2/5)</option>
+                            <option value={1}>⭐ (1/5)</option>
+                          </select>
+                        </div>
+                        <textarea
+                          placeholder="Share your travel experience..."
+                          value={newReviewText}
+                          onChange={(e) => setNewReviewText(e.target.value)}
+                          rows="3"
+                          className="w-full p-3 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 outline-none text-slate-800 dark:text-slate-100"
+                          required
+                        />
+                        <button type="submit" className="px-6 py-2.5 bg-coastal text-white font-semibold rounded-xl text-sm shadow-md hover:scale-105 transition-transform">
+                          Submit Review
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+
+                  <div className="space-y-6">
+                    <div className="glass-card p-6 rounded-3xl bg-gradient-to-br from-ocean-50 to-teal-50 dark:from-ocean-900/30 dark:to-teal-900/10">
+                      <h4 className="font-heading font-bold text-slate-900 dark:text-white mb-4">Plan Your Visit</h4>
+
+                      <div className="space-y-4 text-sm">
+                        <div>
+                          <span className="text-slate-500 dark:text-slate-400 block mb-1">Best Season</span>
+                          <span className="font-semibold text-slate-800 dark:text-slate-200">{place.bestTime}</span>
+                        </div>
+                        <div>
+                          <span className="text-slate-500 dark:text-slate-400 block mb-1">Nearby Landmarks</span>
+                          <span className="font-semibold text-slate-800 dark:text-slate-200">{place.nearby}</span>
+                        </div>
+                        <div>
+                          <span className="text-slate-500 dark:text-slate-400 block mb-1">Pro Travel Tip</span>
+                          <span className="font-medium text-slate-700 dark:text-slate-300 leading-relaxed block bg-white/50 dark:bg-slate-800/50 p-3 rounded-xl border border-white dark:border-slate-700">{place.tips}</span>
+                        </div>
+                        {place.contact !== "N/A" && (
+                          <div className="pt-2">
+                            <span className="flex items-center gap-2 text-teal-600 dark:text-teal-400 font-medium">
+                              <IconPhone /> {place.contact}
+                            </span>
+                          </div>
+                        )}
+                      </div>
+
+                      <a
+                        href={place.mapsLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full mt-6 py-3 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-xl font-semibold flex justify-center items-center gap-2 hover:scale-[1.02] transition-transform text-center shadow-md cursor-pointer"
+                      >
+                        <IconMapPin /> Open in Google Maps
+                      </a>
+                    </div>
+
+                    {place.gallery && place.gallery.length > 0 && (
+                      <div>
+                        <h4 className="font-heading font-bold text-slate-900 dark:text-white mb-3">Photos of the Gem</h4>
+                        <div className="grid grid-cols-2 gap-2">
+                          {place.gallery.map((img, i) => (
+                            <img
+                              key={i}
+                              src={img}
+                              onClick={() => setCurrentImageIndex(i)}
+                              className={`h-24 w-full object-cover rounded-xl cursor-pointer hover:opacity-85 transition-opacity border-2 ${currentImageIndex === i ? 'border-ocean-500 dark:border-teal-400' : 'border-transparent'}`}
+                            />
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </motion.div>
+        </AnimatePresence>
+      );
+    };
+
+    const FoodCard = ({ food }) => {
+      return (
+        <motion.div
+          whileHover={{ y: -8 }}
+          className="glass-card rounded-[2rem] overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:shadow-sunset-500/10 flex flex-col h-full relative"
+        >
+          <div className="relative h-56 overflow-hidden m-2 rounded-[1.5rem]">
+            <img
+              src={food.image}
+              alt={food.name}
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent"></div>
+          </div>
+
+          <div className="p-6 flex flex-col flex-grow">
+            <h3 className="text-xl font-heading font-semibold text-slate-900 dark:text-white mb-2">
+              {food.name}
+            </h3>
+            <p className="text-sm text-slate-600 dark:text-slate-300 font-light flex-grow leading-relaxed">
+              {food.desc}
+            </p>
+          </div>
+        </motion.div>
+      );
+    };
+
+    const ArtisanCard = ({ artisan }) => {
+      return (
+        <motion.div
+          whileHover={{ y: -8 }}
+          className="glass-card rounded-[2rem] overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:shadow-ocean-500/10 flex flex-col h-full relative"
+        >
+          <div className="relative h-64 overflow-hidden m-2 rounded-[1.5rem]">
+            <img
+              src={artisan.image}
+              alt={artisan.name}
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent"></div>
+            <div className="absolute top-4 left-4 bg-black/40 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-sm">
+              {artisan.category}
+            </div>
+          </div>
+
+          <div className="p-6 flex flex-col flex-grow justify-between gap-4">
+            <div>
+              <h3 className="text-xl font-heading font-semibold text-slate-900 dark:text-white group-hover:text-ocean-500 dark:group-hover:text-teal-400 transition-colors">
+                {artisan.name}
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-300 font-light leading-relaxed mt-2 mb-4">
+                {artisan.desc}
+              </p>
+
+              {/* Premium Tourist Experience Metrics */}
+              <div className="grid grid-cols-2 gap-2 text-xs border-t border-slate-100 dark:border-slate-800/60 pt-4 mb-4">
+                <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+                  <span className="text-ocean-500 dark:text-teal-400"><IconMapPin /></span>
+                  <span className="truncate" title={artisan.distance}>{artisan.distance.split(" from")[0]}</span>
+                </div>
+                <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+                  <span className="text-ocean-500 dark:text-teal-400"><IconClock /></span>
+                  <span className="truncate" title={artisan.duration}>{artisan.duration.split(" travel")[0]}</span>
+                </div>
+                <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300 col-span-2">
+                  <span className="text-ocean-500 dark:text-teal-400"><IconCloudSun /></span>
+                  <span className="truncate" title={artisan.bestTime}>{artisan.bestTime}</span>
+                </div>
+                <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300 col-span-2">
+                  <span className="text-ocean-500 dark:text-teal-400"><IconTicket /></span>
+                  <span className="truncate" title={artisan.entryFee}>{artisan.entryFee}</span>
+                </div>
+              </div>
+
+              {/* Quick Travel Tip */}
+              <div className="text-[11px] bg-slate-50 dark:bg-slate-800/40 p-2.5 rounded-xl border border-slate-100 dark:border-slate-800 flex items-start gap-2 mb-2">
+                <span className="text-amber-500 text-xs mt-0.5">💡</span>
+                <p className="text-slate-600 dark:text-slate-300 italic font-light line-clamp-2 leading-relaxed">
+                  {artisan.tips}
+                </p>
+              </div>
+            </div>
+
+            <div className="space-y-2 text-xs text-slate-500 dark:text-slate-400 pt-4 border-t border-slate-100 dark:border-slate-800/60">
+              <div className="flex gap-2.5 items-start">
+                <span className="text-ocean-500 dark:text-teal-400 mt-0.5"><IconMapPin /></span>
+                <span className="leading-normal">{artisan.address}</span>
+              </div>
+              {artisan.contact && (
+                <div className="flex gap-2.5 items-center">
+                  <span className="text-ocean-500 dark:text-teal-400"><IconPhone /></span>
+                  <span>{artisan.contact}</span>
+                </div>
+              )}
+              <div className="flex gap-2.5 items-center">
+                <span className="text-ocean-500 dark:text-teal-400"><IconClock /></span>
+                <span>{artisan.hours}</span>
+              </div>
+            </div>
+
+            <div className="pt-2">
+              <a
+                href={artisan.mapsLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3 bg-slate-900 dark:bg-teal-500 text-white dark:text-slate-900 rounded-xl font-semibold flex justify-center items-center gap-2 hover:scale-[1.02] transition-transform text-xs shadow-md"
+              >
+                <IconMapPin /> Visit Location
+              </a>
+            </div>
+          </div>
+        </motion.div>
+      );
+    };
+
+    const ArtisansView = ({ artisans }) => {
+      return (
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 20 }}
+          className="max-w-7xl mx-auto py-24 px-4 sm:px-6 lg:px-8 space-y-12"
+        >
+          <div className="text-center space-y-4">
+            <span className="px-4 py-1.5 bg-ocean-500/10 text-ocean-600 dark:text-teal-400 text-xs font-bold uppercase rounded-full tracking-widest shadow-sm">
+              Heritage & Crafts
+            </span>
+            <h2 className="text-4xl sm:text-5xl font-heading font-bold text-slate-900 dark:text-white leading-[1.2]">
+              Artisans & Cultural Crafts
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-400 max-w-2xl mx-auto font-light">
+              Explore Mangalore's vibrant heritage through its local workshops, state emporiums, traditional costume makers, and unique coastal handicrafts.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 pt-8">
+            {artisans.map(artisan => (
+              <ArtisanCard key={artisan.id} artisan={artisan} />
+            ))}
+          </div>
+        </motion.div>
+      );
+    };
+
+    const AIGuide = () => {
+      const [messages, setMessages] = useState([
+        {
+          id: 1,
+          sender: "bot",
+          text: "Namaskara! 🌴 I am Arnav, your local Mangalorean travel guide. I'm ready to answer any questions about our hidden beaches, cascades, temples, legendary ghee roasts, and traditional artisan craft workshops. \n\nNo API key or setup required—ask me anything, or try one of the suggested prompts below!"
+        }
+      ]);
+      const [inputValue, setInputValue] = useState("");
+      const [typing, setTyping] = useState(false);
+      const [context, setContext] = useState({ lastItem: null, lastTopic: null });
+      const chatEndRef = useRef(null);
+
+      useEffect(() => {
+        chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+      }, [messages]);
+
+      const prompts = [
+        "Beaches in Mangalore",
+        "One-day trip plan",
+        "Where to try Kori Rotti?",
+        "Near Pilikula Nisargadhama",
+        "2-day itinerary plan"
+      ];
+
+      // Knowledge Base
+      const kb = {
+        places: initialPlaces,
+        foods: initialFoods,
+        artisans: initialArtisans,
+        temples: [
+          {
+            name: "Someshwara Temple",
+            desc: "An ancient temple dedicated to Lord Shiva, sitting atop a rocky cliff directly overlooking the Someshwara Beach shoreline.",
+            category: "Temple",
+            tips: "Visit during evening hours to experience the beautiful sunset behind the temple rocks.",
+            entryFee: "Free",
+            time: "6:00 AM - 1:00 PM, 4:00 PM - 8:30 PM",
+            mapsLink: "https://www.google.com/maps/search/?api=1&query=Someshwara+Temple+Mangalore"
+          },
+          {
+            name: "Kadri Manjunatha Temple",
+            desc: "A historic 10th-century temple featuring amazing laterite stone cave structures (Pandava Caves) and natural hot springs (Gomukhas).",
+            category: "Temple",
+            tips: "Walk up to the Pandava caves located on the hill right behind the temple complex.",
+            entryFee: "Free",
+            time: "5:30 AM - 1:00 PM, 4:00 PM - 8:00 PM",
+            mapsLink: "https://www.google.com/maps/search/?api=1&query=Kadri+Manjunatha+Temple+Mangalore"
+          },
+          {
+            name: "Mangaladevi Temple",
+            desc: "The ancient 9th-century temple that gave Mangalore its name. Extremely sacred, built in traditional Kerala-style wooden architecture.",
+            category: "Temple",
+            tips: "Dussehra is celebrated here with grand coastal pageantry and Yakshagana performances.",
+            entryFee: "Free",
+            time: "6:00 AM - 1:00 PM, 4:00 PM - 8:30 PM",
+            mapsLink: "https://www.google.com/maps/search/?api=1&query=Mangaladevi+Temple+Mangalore"
+          }
+        ]
+      };
+
+      const getIntelligentResponse = (query) => {
+        const q = query.toLowerCase();
+        let reply = "";
+        let matchedItem = null;
+        let matchedTopic = null;
+
+        // 1. Scanning for specific items in our databases
+        // Scanning places
+        for (const place of kb.places) {
+          if (q.includes(place.name.toLowerCase()) || (place.nearby && q.includes(place.nearby.toLowerCase()))) {
+            matchedItem = place;
+            matchedTopic = "place";
+            break;
+          }
+        }
+        // Scanning foods
+        if (!matchedItem) {
+          for (const food of kb.foods) {
+            if (q.includes(food.name.toLowerCase())) {
+              matchedItem = food;
+              matchedTopic = "food";
+              break;
+            }
+          }
+        }
+        // Scanning artisans
+        if (!matchedItem) {
+          for (const artisan of kb.artisans) {
+            if (q.includes(artisan.name.toLowerCase())) {
+              matchedItem = artisan;
+              matchedTopic = "artisan";
+              break;
+            }
+          }
+        }
+        // Scanning temples
+        if (!matchedItem) {
+          for (const temple of kb.temples) {
+            if (q.includes(temple.name.toLowerCase())) {
+              matchedItem = temple;
+              matchedTopic = "temple";
+              break;
+            }
+          }
+        }
+
+        // 2. Contextual follow-up handling
+        const isFollowUp = q.includes("timing") || q.includes("hour") || q.includes("time") ||
+          q.includes("tip") || q.includes("advice") || q.includes("precaution") ||
+          q.includes("fee") || q.includes("ticket") || q.includes("cost") || q.includes("price") ||
+          q.includes("reach") || q.includes("get there") || q.includes("map") || q.includes("route") || q.includes("drive") || q.includes("way") ||
+          q.includes("address") || q.includes("location") || q.includes("contact") || q.includes("phone") || q.includes("call");
+
+        if (isFollowUp && context.lastItem) {
+          const item = context.lastItem;
+          reply = `Since we were discussing **${item.name}**, here are the specific details you asked for:\n\n`;
+
+          if (q.includes("timing") || q.includes("hour") || q.includes("time")) {
+            reply += `⏰ **Hours**: ${item.time || item.hours || "Open all day"}\n`;
+          }
+          if (q.includes("tip") || q.includes("advice") || q.includes("precaution")) {
+            reply += `💡 **Pro Tip**: ${item.tips || "No special permits needed. Carry drinking water."}\n`;
+          }
+          if (q.includes("fee") || q.includes("ticket") || q.includes("cost") || q.includes("price")) {
+            reply += `🎟️ **Entry Fee**: ${item.entryFee || "Free Entry"}\n`;
+          }
+          if (q.includes("reach") || q.includes("get there") || q.includes("map") || q.includes("route") || q.includes("drive") || q.includes("way") || q.includes("location") || q.includes("address")) {
+            reply += `📍 **Distance**: ${item.distance || "Located inside the city limits"}\n`;
+            if (item.duration) reply += `🚗 **Travel Time**: ${item.duration}\n`;
+            if (item.address) reply += `🏠 **Address**: ${item.address}\n`;
+            reply += `🗺️ **Google Maps Link**: [Open on Google Maps](${item.mapsLink}) (Opens in new tab)\n`;
+          }
+          if (q.includes("contact") || q.includes("phone") || q.includes("call")) {
+            reply += `📞 **Contact Info**: ${item.contact || "N/A"}\n`;
+          }
+
+          reply += `\nIs there anything else you'd like to check about ${item.name}?`;
+          return reply;
+        }
+
+        // 3. Direct matched item details
+        if (matchedItem) {
+          setContext({ lastItem: matchedItem, lastTopic: matchedTopic });
+
+          if (matchedTopic === "place") {
+            return `### 🌟 Spot Highlight: **${matchedItem.name}**\n\n` +
+              `**Category**: ${matchedItem.category} | ⭐ **Rating**: ${matchedItem.rating}/5\n\n` +
+              `*${matchedItem.fullDesc}*\n\n` +
+              `📍 **Distance**: ${matchedItem.distance}\n` +
+              `⏰ **Timings**: ${matchedItem.time}\n` +
+              `🎟️ **Entry Fee**: ${matchedItem.entryFee}\n` +
+              `💡 **Travel Tip**: *${matchedItem.tips}*\n\n` +
+              `🗺️ You can head straight here: [Open in Google Maps](${matchedItem.mapsLink})`;
+          }
+          if (matchedTopic === "food") {
+            return `### 🌶️ Culinary Specialty: **${matchedItem.name}**\n\n` +
+              `*${matchedItem.desc}*\n\n` +
+              `💡 **Local Dining Recommendation**: Make sure to check out iconic local outlets like Ideal Cafe or family-run coastal diners to try fresh, authentic preparations of this specialty!`;
+          }
+          if (matchedTopic === "artisan") {
+            return `### 🎨 Heritage Workshop: **${matchedItem.name}**\n\n` +
+              `**Category**: ${matchedItem.category}\n\n` +
+              `*${matchedItem.desc}*\n\n` +
+              `🏠 **Address**: ${matchedItem.address}\n` +
+              `⏰ **Visiting Hours**: ${matchedItem.hours}\n` +
+              `📞 **Contact**: ${matchedItem.contact}\n` +
+              `💡 **Traveler Tip**: *${matchedItem.tips}*\n\n` +
+              `🗺️ View details: [Open in Google Maps](${matchedItem.mapsLink})`;
+          }
+          if (matchedTopic === "temple") {
+            return `### 🛕 Sacred Heritage: **${matchedItem.name}**\n\n` +
+              `*${matchedItem.desc}*\n\n` +
+              `⏰ **Timings**: ${matchedItem.time}\n` +
+              `🎟️ **Entry**: ${matchedItem.entryFee}\n` +
+              `💡 **Pro Tip**: *${matchedItem.tips}*\n\n` +
+              `🗺️ Location details: [Google Maps Direct Link](${matchedItem.mapsLink})`;
+          }
+        }
+
+        // 4. Intent scoring matching
+        // ITINERARIES
+        if (q.includes("1-day") || q.includes("1 day") || q.includes("one day") || (q.includes("trip") && (q.includes("short") || q.includes("single")))) {
+          return "### 🗺️ Optimized 1-Day Mangalore Itinerary\n\n" +
+            "If you're in Mangalore for just a single day, here is a highly recommended schedule to experience our absolute highlights:\n\n" +
+            "🌅 **06:30 AM - Sunrise Surf**\n" +
+            "Head to **Sasihithlu Estuary** (25 km north of city). Catch the stunning sunrise where the Shambhavi river converges with the Arabian sea. Excellent spot for surfing or peaceful walks.\n\n" +
+            "🥞 **09:00 AM - Fluffy Buns Breakfast**\n" +
+            "Stop by a local diner to relish hot **Mangalorean Buns** (sweet, banana-infused fluffy bread) paired with spiced coconut chutney and piping hot filter tea.\n\n" +
+            "🏛️ **11:00 AM - Heritage Tour**\n" +
+            "Explore **Pilikula Nisargadhama** to walk through the traditional *Guthu Mane* manor house. Admire the gorgeous solid wood carvings and clay-tiled roofs.\n\n" +
+            "🍛 **01:30 PM - Classic Seafood Lunch**\n" +
+            "Relish authentic **Kori Rotti** (crispy rice sheets smothered in rich chicken curry) or **Neer Dosa with Fish Fry** (crispy pan-fried king fish).\n\n" +
+            "🎨 **03:30 PM - Pottery Workshop**\n" +
+            "Discover the beautifully restored heritage space **Kadri Rocks** and try your hand at clay pottery.\n\n" +
+            "🌇 **05:30 PM - Beach Sunset**\n" +
+            "Conclude your day with a scenic sunset walk at **Battapady Beach** sitting next to the majestic stone sea walls.\n\n" +
+            "🍨 **07:30 PM - Gadbad Sundae**\n" +
+            "Finish your day at Ideal Cafe with our world-famous layered **Gadbad Ice Cream**!";
+        }
+
+        if (q.includes("2-day") || q.includes("2 day") || q.includes("two day") || q.includes("two days") || q.includes("weekend") || q.includes("itinerary") || q.includes("plan")) {
+          return "### 🗺️ Premium 2-Day Mangalore Itinerary\n\n" +
+            "This premium two-day weekend schedule is crafted to blend coastal nature, cultural heritage, spiritual sites, and legendary dining:\n\n" +
+            "#### **Day 1: Coastlines, Surfing & Sunsets**\n" +
+            "- **Morning (07:00 AM)**: Watch the spectacular confluence views at **Sasihithlu Estuary**. Try a private surf lesson on white sand banks.\n" +
+            "- **Breakfast (09:30 AM)**: Enjoy soft, lacy **Neer Dosa** with hot cardamom-sweetened coconut milk.\n" +
+            "- **Mid-day (11:30 AM)**: Visit **Cauvery Arts & Crafts Emporium** in Hampankatta to browse authentic state certified sandalwood carvings.\n" +
+            "- **Lunch (01:00 PM)**: Fiery-red **Chicken Ghee Roast** cooked in generous pure ghee and spices.\n" +
+            "- **Afternoon (03:30 PM)**: Walk through the coconut groves at **Saripalla Viewpoint** for a panoramic overview of Netravathi River.\n" +
+            "- **Sunset (05:30 PM)**: Catch the quiet sunset behind the sea wall rocks at **Battapady Beach**.\n\n" +
+            "#### **Day 2: Heritage Cascades & Sacred Spaces**\n" +
+            "- **Morning (08:00 AM)**: Hike up the green trail of **Adyar Falls** or **Arbi Falls** (best in monsoon/post-monsoon).\n" +
+            "- **Mid-day (10:30 AM)**: Experience the 10th-century **Kadri Manjunatha Temple** and hike up to the Pandava caves.\n" +
+            "- **Lunch (01:00 PM)**: Traditional parboiled red rice served with spicy coconut-based **Fish Curry Meal** on a banana leaf.\n" +
+            "- **Afternoon (02:30 PM)**: Head to Vamanjoor to tour **Pilikula Nisargadhama**'s grand Guthu Mane estate and biological reserve.\n" +
+            "- **Evening (05:00 PM)**: Visit **Yakshagana & Costume Artisans** in Car Street to see master craftsmen making gold wooden headgears (*Kirita*).\n" +
+            "- **Night (07:30 PM)**: Chill out with the towering layers of **Gadbad Ice Cream**!\n\n" +
+            "*(Tip: Let me know if you need specific details for any of these individual locations!)*";
+        }
+
+        // BEACHES
+        if (q.includes("beach") || q.includes("beaches") || q.includes("coast") || q.includes("shore") || q.includes("sea") || q.includes("ocean")) {
+          return "### 🌊 Mangalore's Pristine Coastlines\n\n" +
+            "Mangalore is widely famous for its quiet, uncommercialized beaches where rivers converge with the sea:\n\n" +
+            "1. **Sasihithlu Estuary** (25 km from city): A majestic white sand spit where the Shambhavi and Nandini rivers converge. Famous as India's surfing sanctuary.\n" +
+            "2. **Battapady Beach** (15 km from city): Tucked away in Ullal, featuring dramatic stone sea walls and rocky erosion blocks. Perfect for sunset photography.\n" +
+            "3. **Someshwara Beach**: Famous for its massive black rock formations (Rudra Shile) and the ancient Someshwara Temple overlooking the waves.\n" +
+            "4. **Tannirbhavi Beach**: A highly popular beach with clean sandy stretches, pine trees, and a floating ferry ride across the Gurupura river.\n" +
+            "5. **NITK Beach (Suratkal)**: Features a beautiful white lighthouse sitting on a rocky hill directly on the beach.\n\n" +
+            "*(Would you like to know how to reach or timings for Sasihithlu or Battapady? Just ask!)*";
+        }
+
+        // WATERFALLS
+        if (q.includes("waterfall") || q.includes("waterfalls") || q.includes("falls") || q.includes("cascade") || q.includes("cascades") || q.includes("trek")) {
+          return "### 🌿 Hidden Seasonal Cascades\n\n" +
+            "Nestled inside lush tropical valleys on the city outskirts, we have two gorgeous secret waterfalls:\n\n" +
+            "1. **Adyar Falls** (Valachil - 12 km from city): Cascades down stepped laterite rocks inside a lush green valley. Perfect for nature walks. (Best season: June to October).\n" +
+            "2. **Arbi Falls** (Kulshekar - 7 km from city): A beautiful seasonal stepping waterfall flowing over rocky ledges into a clear, shaded natural basin.\n\n" +
+            "*(💡 Tip: Wear sturdy grip boots. The rock ledges get extremely slippery during heavy monsoons!)*";
+        }
+
+        // FOOD
+        if (q.includes("food") || q.includes("cuisine") || q.includes("dish") || q.includes("dishes") || q.includes("eat") || q.includes("hungry") || q.includes("restaurant") || q.includes("cafe")) {
+          return "### 🌶️ Culinary Masterpieces of coastal Karnataka\n\n" +
+            "Our local coastal gastronomy is defined by fiery ghee roasts, fresh fish fry, and lacy rice crepes:\n\n" +
+            "- **Kori Rotti**: Wafer-thin crispy rice sheets served with spicy, red coconut-milk chicken curry.\n" +
+            "- **Neer Dosa with Fish Fry**: Super soft, paper-thin rice crepes paired with semolina-coated crispy King Fish (Anjal).\n" +
+            "- **Chicken Ghee Roast**: Fiery red tender chicken roasted slowly in rich ghee and local spices. (Prawn Ghee Roast is an amazing seafood version!)\n" +
+            "- **Mangalore Buns**: Sweet, fluffy banana-infused deep-fried pooris. Essential tea-time snack.\n" +
+            "- **Kotte Kadubu**: Aromatic idli batter steamed inside jackfruit leaves woven cups.\n" +
+            "- **Gadbad Ice Cream**: Mangalore's signature layered ice cream sundae with fruits, jelly, and dry fruits in a tall glass.\n\n" +
+            "*(Ask me: 'Where to try Kori Rotti?' or 'Tell me about Mangalore Buns' to learn more!)*";
+        }
+
+        // ARTISANS
+        if (q.includes("artisan") || q.includes("artisans") || q.includes("craft") || q.includes("crafts") || q.includes("handicrafts") || q.includes("workshop") || q.includes("pottery") || q.includes("sandalwood")) {
+          return "### 🎨 Artisans & Cultural Crafts of Mangalore\n\n" +
+            "We showcase five distinct heritage spaces carrying forward ancient coastal Karnataka traditions:\n\n" +
+            "1. **Kadri Rocks Art Space** (Ladyhill): Pottery workshops inside a century-old traditional tiled house.\n" +
+            "2. **Cauvery Emporium** (Hampankatta): State emporium showcasing Mysore silk, sandalwood, and Bidri metalwork.\n" +
+            "3. **The Cottage Crafts** (Falnir): Charming boutique with coastal brass lamps and terracotta crafts.\n" +
+            "4. **Karavali Crafts** (Ladyhill): Preserves coconut shell polished gifts, bamboo, and traditional toys.\n" +
+            "5. **Yakshagana Costume Workshop** (Car Street): Master artists handcrafting grand headgears (*Kirita*) and chest shields for Yakshagana folk theater.\n\n" +
+            "*(Just ask: 'Tell me about Kadri Rocks' or 'Where is Yakshagana art?' for contact, timing and directions!)*";
+        }
+
+        // TEMPLES
+        if (q.includes("temple") || q.includes("temples") || q.includes("spiritual") || q.includes("kadri temple") || q.includes("mangaladevi")) {
+          return "### 🛕 Ancient Sacred Temples\n\n" +
+            "Mangalore boasts some of the most culturally significant, centuries-old temples constructed in unique coastal-Kerala wooden architectures:\n\n" +
+            "1. **Kadri Manjunatha Temple** (10th Century): Dedicated to Lord Shiva, famous for its natural hot springs (Gomukhas) and Pandava Caves on the hill.\n" +
+            "2. **Someshwara Temple**: Perched dramatically on rocky cliffs directly overlooking the Arabian Sea waves.\n" +
+            "3. **Mangaladevi Temple** (9th Century): The historical temple that gave the city its name. Exquisite traditional wooden structure.\n\n" +
+            "*(Let me know if you need timings or Google Maps links for any of these temples!)*";
+        }
+
+        // PILIKULA
+        if (q.includes("pilikula")) {
+          const pilikula = kb.places.find(p => p.id === 6);
+          setContext({ lastItem: pilikula, lastTopic: "place" });
+          return `### 🌿 Pilikula Nisargadhama Eco Park\n\n` +
+            `*${pilikula.fullDesc}*\n\n` +
+            `📍 **Distance**: ${pilikula.distance} (Vamanjoor)\n` +
+            `⏰ **Timings**: ${pilikula.time}\n` +
+            `🎟️ **Entry Fee**: ${pilikula.entryFee}\n` +
+            `💡 **Pro Tip**: Don't miss the grand biological reserve, the heritage Guthu Mane tour, and traditional handloom weavers workspace.\n\n` +
+            `🗺️ Maps: [Get Google Maps directions](${pilikula.mapsLink})`;
+        }
+
+        // GENERAL REQS / HELP
+        if (q.includes("best") || q.includes("recommend") || q.includes("suggest") || q.includes("famous") || q.includes("gems")) {
+          return "Namaskara! I highly recommend checking out:\n" +
+            "1. **Sasihithlu Estuary** for world-class river-ocean views and surfing.\n" +
+            "2. **Adyar Falls** for quiet forest waterfalls.\n" +
+            "3. **Kadri Rocks** for a heritage pottery workshop experience.\n" +
+            "4. **Chicken Ghee Roast** or **Kori Rotti** for the ultimate local culinary experience.\n\n" +
+            "Tell me what matches your interest: Nature, Beaches, Gastronomy, or Crafts?";
+        }
+
+        // GREETINGS
+        if (q.includes("hi") || q.includes("hello") || q.includes("hey") || q.includes("namaskara") || q.includes("namaste") || q.includes("good morning") || q.includes("good evening") || q.includes("good afternoon")) {
+          return "Namaskara! 🙏 Welcome to Mangalore. I am Arnav, your local digital travel concierge.\n\n" +
+            "How can I help you today? You can ask about our secret beaches, waterfalls, sacred temples, what to eat, or get a custom 1-day/2-day travel plan!";
+        }
+
+        // THANKS
+        if (q.includes("thanks") || q.includes("thank you") || q.includes("awesome") || q.includes("cool") || q.includes("great") || q.includes("helpful")) {
+          return "You are most welcome! Mangalore is a beautiful city of warm people, rich heritage, and outstanding food. \n\nLet me know if you need maps links, timings, or suggestions for another location. Enjoy your coastal journey! 🌴🌊";
+        }
+
+        // FALLBACK
+        return "Namaskara! I want to make sure you get the best travel advice. I am configured with the complete local tourism guide.\n\n" +
+          "You can ask me questions like:\n" +
+          "- *'What are the best beaches in Mangalore?'*\n" +
+          "- *'Suggest hidden gems for a one-day trip.'*\n" +
+          "- *'Where can I try authentic Kori Rotti?'*\n" +
+          "- *'What places can I visit near Pilikula?'*\n" +
+          "- *'What should I do in Mangalore for 2 days?'*\n\n" +
+          "What would you like to explore?";
+      };
+
+      const handleSendMessage = (textToSend) => {
+        if (!textToSend.trim()) return;
+
+        setMessages(prev => [...prev, { id: Date.now(), sender: "user", text: textToSend }]);
+        setInputValue("");
+        setTyping(true);
+
+        // Simulate intelligent local processing speed (800ms delay)
+        setTimeout(() => {
+          setTyping(false);
+          setMessages(prev => [...prev, {
+            id: Date.now() + 1,
+            sender: "bot",
+            text: getIntelligentResponse(textToSend)
+          }]);
+        }, 800);
+      };
+
+      return (
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 20 }}
+          className="max-w-4xl mx-auto py-24 px-4 sm:px-6 relative"
+        >
+          <div className="text-center mb-10">
+            <span className="px-4 py-1.5 bg-ocean-50 dark:bg-slate-800 text-ocean-600 dark:text-teal-400 text-xs font-bold uppercase rounded-full tracking-widest shadow-sm">
+              Local Concierge
+            </span>
+            <h2 className="text-4xl font-heading font-bold text-slate-900 dark:text-white mt-3">Coastal Expert Chat Guide</h2>
+            <p className="text-sm text-slate-600 dark:text-slate-400 mt-2 font-light">Ask Arnav questions about sights, food, beaches, temples, hidden gems, and crafts.</p>
+          </div>
+
+          <div className="glass-card rounded-[2.5rem] overflow-hidden flex flex-col h-[650px] shadow-2xl border border-white/40 dark:border-slate-800/80 relative">
+            {/* Guide Header */}
+            <div className="bg-slate-900 text-white p-6 flex items-center justify-between border-b border-slate-800">
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-2xl bg-coastal flex items-center justify-center shadow-lg text-white font-bold text-xl">
+                  A
+                </div>
+                <div>
+                  <h3 className="font-heading font-bold text-lg leading-tight">Arnav</h3>
+                  <p className="text-xs text-teal-400 flex items-center gap-1.5 font-light">
+                    <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                    Local AI Expert (Instant)
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Message Area */}
+            <div className="flex-grow p-6 overflow-y-auto space-y-4 bg-slate-50/40 dark:bg-slate-900/20 hide-scrollbar">
+              {messages.map(msg => (
+                <div
+                  key={msg.id}
+                  className={`flex ${msg.sender === "user" ? "justify-end" : "justify-start"}`}
+                >
+                  <div className={`max-w-[80%] rounded-[1.8rem] p-4 text-sm leading-relaxed shadow-sm ${msg.sender === "user"
+                    ? "bg-slate-900 text-white rounded-tr-none dark:bg-teal-500 dark:text-slate-950 font-medium"
+                    : "bg-white text-slate-800 dark:bg-slate-800 dark:text-slate-200 rounded-tl-none border border-slate-100 dark:border-slate-700/50"
+                    }`}>
+                    <p className="whitespace-pre-line font-light">{msg.text}</p>
+                  </div>
+                </div>
+              ))}
+
+              {typing && (
+                <div className="flex justify-start">
+                  <div className="bg-white dark:bg-slate-800 rounded-[1.8rem] rounded-tl-none p-4 shadow-sm border border-slate-100 dark:border-slate-700/50 flex gap-1 items-center py-5 px-6">
+                    <span className="w-1.5 h-1.5 bg-slate-400 dark:bg-slate-200 rounded-full animate-typing"></span>
+                    <span className="w-1.5 h-1.5 bg-slate-400 dark:bg-slate-200 rounded-full animate-typing [animation-delay:0.2s]"></span>
+                    <span className="w-1.5 h-1.5 bg-slate-400 dark:bg-slate-200 rounded-full animate-typing [animation-delay:0.4s]"></span>
+                  </div>
+                </div>
+              )}
+              <div ref={chatEndRef} />
+            </div>
+
+            {/* Quick Suggestions */}
+            <div className="px-6 py-4 bg-white/40 dark:bg-slate-900/40 border-t border-slate-100 dark:border-slate-800 hide-scrollbar overflow-x-auto whitespace-nowrap flex gap-2 flex-shrink-0">
+              {prompts.map((p, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => handleSendMessage(p)}
+                  className="px-4 py-2 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-full text-xs font-semibold shadow-sm border border-slate-100 dark:border-slate-700 transition-all hover:scale-105 inline-block"
+                >
+                  {p}
+                </button>
+              ))}
+            </div>
+
+            {/* Input Bar */}
+            <div className="p-4 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 flex gap-2">
+              <input
+                type="text"
+                placeholder="Ask about beaches, waterfalls, foods, itineraries, temples..."
+                value={inputValue}
+                onChange={(e) => setInputValue(e.target.value)}
+                onKeyDown={(e) => e.key === 'Enter' && handleSendMessage(inputValue)}
+                className="flex-grow p-4 text-sm rounded-2xl border border-slate-100 dark:border-slate-850 bg-slate-50 dark:bg-slate-800 outline-none text-slate-800 dark:text-slate-100"
+              />
+              <button
+                onClick={() => handleSendMessage(inputValue)}
+                className="p-4 bg-slate-900 hover:bg-slate-800 dark:bg-teal-500 dark:hover:bg-teal-400 text-white dark:text-slate-950 rounded-2xl shadow-lg flex items-center justify-center hover:scale-105 transition-transform"
+              >
+                <IconSend />
+              </button>
+            </div>
+          </div>
+        </motion.div>
+      );
+    };
+    const ImageGallery = ({ images, onImageUpload }) => {
+      const [lightboxOpen, setLightboxOpen] = useState(false);
+      const [currentIndex, setCurrentIndex] = useState(0);
+      const [customUrl, setCustomUrl] = useState("");
+      const [customLoc, setCustomLoc] = useState("");
+      const [uploading, setUploading] = useState(false);
+
+      const openLightbox = (idx) => {
+        setCurrentIndex(idx);
+        setLightboxOpen(true);
+      };
+
+      const nextSlide = () => setCurrentIndex((currentIndex + 1) % images.length);
+      const prevSlide = () => setCurrentIndex((currentIndex - 1 + images.length) % images.length);
+
+      const handleFormSubmit = (e) => {
+        e.preventDefault();
+        if (!customUrl) return;
+        setUploading(true);
+        setTimeout(() => {
+          onImageUpload(customUrl);
+          setCustomUrl("");
+          setCustomLoc("");
+          setUploading(false);
+        }, 1000);
+      };
+
+      return (
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 20 }}
+          className="max-w-7xl mx-auto py-24 px-4 sm:px-6 lg:px-8"
+        >
+          <div className="text-center mb-16">
+            <span className="px-4 py-1.5 bg-ocean-50 dark:bg-slate-800 text-ocean-600 dark:text-teal-400 text-xs font-bold uppercase rounded-full tracking-widest shadow-sm">
+              Discoveries in Frame
+            </span>
+            <h2 className="text-4xl sm:text-5xl font-heading font-bold text-slate-900 dark:text-white mt-3">Coastal Media Board</h2>
+            <p className="text-sm text-slate-600 dark:text-slate-400 mt-2 font-light">Immersive visual captures of Mangalore's scenic coastal edges.</p>
+          </div>
+
+          <div className="masonry-grid">
+            {images.map((img, idx) => (
+              <motion.div
+                key={idx}
+                className="masonry-item rounded-3xl overflow-hidden shadow-md group relative cursor-pointer"
+                whileHover={{ scale: 1.02 }}
+                onClick={() => openLightbox(idx)}
+              >
+                <img src={img} className="w-full object-cover max-h-[420px] transition-transform duration-700 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <div className="text-white text-center p-4">
+                    <span className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-2 backdrop-blur-md">
+                      🔍
+                    </span>
+                    <p className="text-xs tracking-wider uppercase font-semibold">View Lightbox</p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+
+          {/* Submission Form Dropzone */}
+          <div className="mt-16 max-w-2xl mx-auto glass-card rounded-[2.5rem] p-6 sm:p-10 shadow-2xl">
+            <div className="text-center mb-8">
+              <h3 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">Submit Your Coastal Shots</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 font-light">Share your own hidden discovery with travelers worldwide.</p>
+            </div>
+
+            <form onSubmit={handleFormSubmit} className="space-y-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="flex flex-col space-y-1.5">
+                  <label className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Image URL</label>
+                  <input
+                    type="url"
+                    placeholder="https://images.unsplash.com/..."
+                    value={customUrl}
+                    onChange={(e) => setCustomUrl(e.target.value)}
+                    className="p-3 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 outline-none text-slate-800 dark:text-slate-100"
+                    required
+                  />
+                </div>
+                <div className="flex flex-col space-y-1.5">
+                  <label className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Location Tag</label>
+                  <input
+                    type="text"
+                    placeholder="e.g. Ullal Backwaters"
+                    value={customLoc}
+                    onChange={(e) => setCustomLoc(e.target.value)}
+                    className="p-3 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 outline-none text-slate-800 dark:text-slate-100"
+                  />
+                </div>
+              </div>
+              <button
+                type="submit"
+                className="w-full py-4 bg-slate-900 dark:bg-teal-500 text-white dark:text-slate-950 font-bold rounded-2xl hover:scale-[1.01] transition-all shadow-md flex items-center justify-center gap-2"
+                disabled={uploading}
+              >
+                <IconUpload /> {uploading ? "Publishing to Board..." : "Publish discovery"}
+              </button>
+            </form>
+          </div>
+
+          {/* Lightbox Overlay */}
+          <AnimatePresence>
+            {lightboxOpen && (
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                className="fixed inset-0 z-50 bg-black/95 flex flex-col justify-between p-4"
+                onClick={() => setLightboxOpen(false)}
+              >
+                <div className="flex justify-between items-center text-white p-4">
+                  <span className="text-sm font-semibold tracking-widest">{currentIndex + 1} / {images.length}</span>
+                  <button
+                    onClick={() => setLightboxOpen(false)}
+                    className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center"
+                  >
+                    <IconX />
+                  </button>
+                </div>
+
+                <div className="flex-grow flex items-center justify-center relative px-10">
+                  <button
+                    onClick={(e) => { e.stopPropagation(); prevSlide(); }}
+                    className="absolute left-4 w-12 h-12 bg-white/10 hover:bg-white/20 text-white rounded-full flex items-center justify-center"
+                  >
+                    ◀
+                  </button>
+
+                  <img
+                    src={images[currentIndex]}
+                    className="max-h-[75vh] max-w-full object-contain rounded-2xl shadow-2xl"
+                    onClick={(e) => e.stopPropagation()}
+                  />
+
+                  <button
+                    onClick={(e) => { e.stopPropagation(); nextSlide(); }}
+                    className="absolute right-4 w-12 h-12 bg-white/10 hover:bg-white/20 text-white rounded-full flex items-center justify-center"
+                  >
+                    ▶
+                  </button>
+                </div>
+
+                <div className="text-center text-slate-400 p-6 text-xs tracking-wider uppercase font-semibold">
+                  Click outer backdrop to exit view
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </motion.div>
+      );
+    };
+
+    const DiscoverView = ({ places, onOpenPlace, wishlist, onToggleWishlist, setCurrentPage }) => {
+      const [searchVal, setSearchVal] = useState("");
+
+      const filtered = places.filter(p =>
+        p.name.toLowerCase().includes(searchVal.toLowerCase()) ||
+        p.category.toLowerCase().includes(searchVal.toLowerCase())
+      );
+
+      const spotLight = places[0]; // Featured Highlight Card
+
+      return (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          className="max-w-7xl mx-auto py-24 px-4 sm:px-6 lg:px-8 space-y-16"
+        >
+          {/* Headline */}
+          <div className="text-center max-w-3xl mx-auto space-y-4">
+            <span className="px-4 py-1.5 bg-coastal/15 text-ocean-600 dark:text-teal-400 text-xs font-bold uppercase rounded-full tracking-widest shadow-sm">
+              Discover Mangalore
+            </span>
+            <h2 className="text-4xl sm:text-6xl font-heading font-bold text-slate-900 dark:text-white leading-[1.2]">
+              A Luxury Heaven of Coastal Sights
+            </h2>
+            <p className="text-slate-600 dark:text-slate-300 font-light text-base leading-relaxed">
+              Browse through our local database or filter destinations immediately below.
+            </p>
+
+            {/* Elegant Search Container */}
+            <div className="pt-4 max-w-xl mx-auto">
+              <div className="glass-card p-2 rounded-2xl shadow-lg border border-white/60 dark:border-slate-800 flex gap-2">
+                <input
+                  type="text"
+                  placeholder="Search beaches, viewpoints, cafes..."
+                  value={searchVal}
+                  onChange={(e) => setSearchVal(e.target.value)}
+                  className="flex-grow p-3 text-sm rounded-xl bg-transparent outline-none text-slate-800 dark:text-slate-100"
+                />
+                <button className="px-6 py-3 bg-slate-900 dark:bg-teal-500 text-white dark:text-slate-900 rounded-xl text-sm font-semibold shadow-sm">
+                  Search
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {searchVal.trim() !== "" ? (
+            <div className="space-y-6">
+              <h3 className="text-xl font-heading font-semibold text-slate-800 dark:text-slate-200 border-b border-slate-100 dark:border-slate-850 pb-2">Search Results ({filtered.length})</h3>
+              {filtered.length > 0 ? (
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                  {filtered.map(p => (
+                    <PlaceCard
+                      key={p.id}
+                      place={p}
+                      onClick={() => onOpenPlace(p)}
+                      onToggleWishlist={onToggleWishlist}
+                      isWishlisted={wishlist.includes(p.id)}
+                    />
+                  ))}
+                </div>
+              ) : (
+                <p className="text-sm text-slate-500 font-light italic">No hidden gems match your query. Try searching for 'Beach' or 'Nature'</p>
+              )}
+            </div>
+          ) : (
+            <>
+              {/* Featured Highlight Card */}
+              <div className="space-y-6">
+                <h3 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">Spotlight Destination</h3>
+                <div className="glass-card rounded-[2.5rem] overflow-hidden grid grid-cols-1 lg:grid-cols-2 shadow-2xl relative border border-white/50 dark:border-slate-850/80">
+                  <div className="h-64 sm:h-96 lg:h-full relative">
+                    <img src={spotLight.image} className="w-full h-full object-cover" />
+                    <div className="absolute top-4 left-4 bg-slate-900/60 backdrop-blur-md text-white text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider">
+                      Featured Highlight
+                    </div>
+                  </div>
+                  <div className="p-6 sm:p-10 flex flex-col justify-between">
+                    <div className="space-y-4">
+                      <div className="flex items-center justify-between">
+                        <span className="text-xs font-bold text-sunset-500 uppercase tracking-widest">{spotLight.category}</span>
+                        <div className="flex items-center gap-1 bg-amber-50 dark:bg-slate-850 px-2.5 py-1 rounded-md text-sunset-500 font-bold text-xs">
+                          <IconStar /> <span>{spotLight.rating}</span>
+                        </div>
+                      </div>
+                      <h4 className="text-3xl font-heading font-bold text-slate-900 dark:text-white">{spotLight.name}</h4>
+                      <p className="text-slate-600 dark:text-slate-300 font-light text-sm leading-relaxed">{spotLight.fullDesc}</p>
+                    </div>
+
+                    <div className="pt-6 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mt-6">
+                      <div>
+                        <span className="text-slate-400 block text-xs uppercase tracking-wider font-semibold">Pro tip</span>
+                        <span className="text-slate-700 dark:text-slate-200 text-sm font-medium">{spotLight.tips}</span>
+                      </div>
+                      <button
+                        onClick={() => onOpenPlace(spotLight)}
+                        className="px-6 py-3 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-full text-sm font-semibold shadow-md hover:scale-105 transition-transform"
+                      >
+                        Explore Gem
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Discovery Spotlight Grid */}
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                {/* Weather Highlights */}
+                <div className="glass-card p-6 rounded-[2rem] flex flex-col justify-between bg-gradient-to-br from-ocean-50 to-teal-50 dark:from-ocean-950/20 dark:to-teal-950/10">
+                  <div className="space-y-4">
+                    <span className="text-xs font-semibold text-ocean-600 dark:text-teal-400 uppercase tracking-wider block">Climate Report</span>
+                    <div className="flex gap-4 items-center">
+                      <span className="text-5xl">☀️</span>
+                      <div>
+                        <h4 className="text-3xl font-bold text-slate-900 dark:text-white">29°C</h4>
+                        <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider mt-0.5">Breezy & Sunny</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="pt-6 border-t border-slate-200/50 dark:border-slate-850/50 mt-6 text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+                    Ideal conditions for coastal exploration. Light offshore wind, high visibility, and clear tropical skies ahead.
+                  </div>
+                </div>
+
+                {/* Wishlist Spotlight */}
+                <div className="glass-card p-6 rounded-[2rem] flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <span className="text-xs font-semibold text-ocean-600 dark:text-teal-400 uppercase tracking-wider block">Saved Discoveries</span>
+                    <h4 className="text-2xl font-heading font-semibold text-slate-900 dark:text-white">My Local Wishlist ({wishlist.length})</h4>
+                  </div>
+                  {wishlist.length > 0 ? (
+                    <div className="mt-4 space-y-2">
+                      {wishlist.map(id => {
+                        const spot = places.find(p => p.id === id);
+                        return spot ? (
+                          <div
+                            key={id}
+                            onClick={() => onOpenPlace(spot)}
+                            className="flex justify-between items-center bg-slate-50 dark:bg-slate-850 p-2.5 rounded-xl border border-slate-100 dark:border-slate-800 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                          >
+                            <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">{spot.name}</span>
+                            <span className="text-[10px] text-sunset-500 font-bold uppercase tracking-wider">{spot.category}</span>
+                          </div>
+                        ) : null;
+                      })}
+                    </div>
+                  ) : (
+                    <p className="text-xs text-slate-500 font-light italic mt-4">Save scenic spots with the heart icon while exploring.</p>
+                  )}
+                  <button
+                    onClick={() => setCurrentPage('explore')}
+                    className="w-full mt-6 py-2.5 bg-slate-900 text-white dark:bg-white dark:text-slate-950 rounded-xl text-xs font-bold hover:opacity-90 transition-opacity"
+                  >
+                    View Hidden Gems
+                  </button>
+                </div>
+
+                {/* AI Concierge quick link */}
+                <div className="glass-card p-6 rounded-[2rem] flex flex-col justify-between bg-gradient-to-br from-sunset-50/30 to-rose-50/20 dark:from-sunset-900/10 dark:to-rose-900/5">
+                  <div className="space-y-4">
+                    <span className="text-xs font-semibold text-sunset-500 uppercase tracking-wider block">Interactive Concierge</span>
+                    <h4 className="text-2xl font-heading font-semibold text-slate-900 dark:text-white">Travel Assistant</h4>
+                    <p className="text-sm text-slate-600 dark:text-slate-400 font-light leading-relaxed">
+                      Ask Arnav about custom 2-day itineraries, weather alerts, or custom food reviews dynamically.
+                    </p>
+                  </div>
+                  <button
+                    onClick={() => setCurrentPage('ai')}
+                    className="w-full mt-6 py-2.5 bg-sunset-500 hover:bg-sunset-600 text-white rounded-xl text-xs font-bold hover:scale-[1.02] transition-all shadow-md flex items-center justify-center gap-1.5"
+                  >
+                    <IconMessage /> Open AI Chat
+                  </button>
+                </div>
+              </div>
+            </>
+          )}
+        </motion.div>
+      );
+    };
+
+    // --- Main Layout --- 
+
+    const App = () => {
+      const [currentPage, setCurrentPage] = useState('home');
+      const [theme, setTheme] = useState('light');
+      const [places, setPlaces] = useState(initialPlaces);
+      const [foods, setFoods] = useState(initialFoods);
+      const [artisans, setArtisans] = useState(initialArtisans);
+      const [galleryImages, setGalleryImages] = useState(initialGalleryImages);
+      const [wishlist, setWishlist] = useState([]);
+      const [selectedPlace, setSelectedPlace] = useState(null);
+
+      // Light/Dark Theme controller
+      const toggleTheme = () => {
+        const nextTheme = theme === 'dark' ? 'light' : 'dark';
+        setTheme(nextTheme);
+        if (nextTheme === 'dark') {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      };
+
+      // Wishlist Managers
+      const handleToggleWishlist = (id) => {
+        setWishlist(prev =>
+          prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]
+        );
+      };
+
+      const handleToggleFoodWishlist = (id) => {
+        setFoodWishlist(prev =>
+          prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]
+        );
+      };
+
+      // Add Custom review locally
+      const handleAddReview = (placeId, review) => {
+        setPlaces(prevPlaces =>
+          prevPlaces.map(p =>
+            p.id === placeId
+              ? { ...p, reviews: [...p.reviews, review] }
+              : p
+          )
+        );
+      };
+
+      // Upload Custom gallery image
+      const handleImageUpload = (url) => {
+        setGalleryImages(prev => [url, ...prev]);
+      };
+
+      return (
+        <>
+          <Navbar
+            currentPage={currentPage}
+            setCurrentPage={setCurrentPage}
+            theme={theme}
+            toggleTheme={toggleTheme}
+          />
+
+          <main className="flex-grow">
+            <AnimatePresence mode="wait">
+              {currentPage === 'home' && (
+                <div key="home" className="space-y-0">
+                  <Hero setCurrentPage={setCurrentPage} />
+                  <DiscoverView
+                    places={places}
+                    onOpenPlace={setSelectedPlace}
+                    wishlist={wishlist}
+                    onToggleWishlist={handleToggleWishlist}
+                    setCurrentPage={setCurrentPage}
+                  />
+                </div>
+              )}
+
+              {currentPage === 'explore' && (
+                <motion.div
+                  key="explore"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 20 }}
+                  className="max-w-7xl mx-auto py-24 px-4 sm:px-6 lg:px-8 space-y-10"
+                >
+                  <div className="text-center space-y-4">
+                    <span className="px-4 py-1.5 bg-coastal/15 text-ocean-600 dark:text-teal-400 text-xs font-bold uppercase rounded-full tracking-widest shadow-sm">
+                      Hidden Gems
+                    </span>
+                    <h2 className="text-4xl sm:text-5xl font-heading font-bold text-slate-900 dark:text-white leading-[1.2]">
+                      Spectacular Scenic Edges
+                    </h2>
+                    <p className="text-sm text-slate-600 dark:text-slate-400 max-w-2xl mx-auto font-light">
+                      Step away from crowded tourist zones and experience the absolute serenity of Mangalore's secret dunes, rock cliffs, and coastal ecosystems.
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 pt-8">
+                    {places.map((place) => (
+                      <PlaceCard
+                        key={place.id}
+                        place={place}
+                        onClick={() => setSelectedPlace(place)}
+                        onToggleWishlist={handleToggleWishlist}
+                        isWishlisted={wishlist.includes(place.id)}
+                      />
+                    ))}
+                  </div>
+                </motion.div>
+              )}
+
+              {currentPage === 'culture' && (
+                <motion.div
+                  key="culture"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 20 }}
+                  className="max-w-7xl mx-auto py-24 px-4 sm:px-6 lg:px-8 space-y-12"
+                >
+                  <div className="text-center space-y-4">
+                    <span className="px-4 py-1.5 bg-sunset-500/10 text-sunset-500 text-xs font-bold uppercase rounded-full tracking-widest shadow-sm">
+                      Mangalorean Gastronomy
+                    </span>
+                    <h2 className="text-4xl sm:text-5xl font-heading font-bold text-slate-900 dark:text-white leading-[1.2]">
+                      Curated Culinary Masterpieces
+                    </h2>
+                    <p className="text-sm text-slate-600 dark:text-slate-400 max-w-2xl mx-auto font-light">
+                      Taste the dynamic spice arrays, fresh seafood curries, and banana leaf ghee roasts that have defined this coastal haven's heritage for centuries.
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pt-8">
+                    {foods.map(food => (
+                      <FoodCard
+                        key={food.id}
+                        food={food}
+                      />
+                    ))}
+                  </div>
+                </motion.div>
+              )}
+
+              {currentPage === 'artisans' && (
+                <ArtisansView key="artisans" artisans={artisans} />
+              )}
+
+              {currentPage === 'gallery' && (
+                <ImageGallery
+                  key="gallery"
+                  images={galleryImages}
+                  onImageUpload={handleImageUpload}
+                />
+              )}
+
+              {currentPage === 'ai' && (
+                <AIGuide key="ai" />
+              )}
+            </AnimatePresence>
+          </main>
+
+          <footer className="bg-slate-950 text-slate-400 py-12 border-t border-slate-900 mt-24">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+              <div className="flex items-center gap-3">
+                <div className="w-8 h-8 rounded-lg bg-coastal flex items-center justify-center text-white font-bold text-lg">M</div>
+                <span className="font-heading font-bold text-xl text-white tracking-tight">Mangalore.</span>
+              </div>
+              <p className="text-xs font-light">© 2026 Mangalore Hidden Gems. Made with extreme precision and luxury styling.</p>
+            </div>
+          </footer>
+
+          {/* Destination Details Modal */}
+          <Modal
+            isOpen={selectedPlace !== null}
+            onClose={() => setSelectedPlace(null)}
+            place={selectedPlace ? places.find(p => p.id === selectedPlace.id) : null}
+            onToggleWishlist={handleToggleWishlist}
+            isWishlisted={selectedPlace ? wishlist.includes(selectedPlace.id) : false}
+            onAddReview={handleAddReview}
+          />
+        </>
+      );
+    };
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />); 
+  </script>
+</body>
+
+</html>
